@@ -2,6 +2,8 @@
 
 **Python automation · data cleaning · FFmpeg media pipelines · Android/Termux CLI tools**
 
+> 🟢 **Available for freelance.** Python automation, data cleaning and API integrations. **[Hire me →](https://alecuweb.com/hire/)**
+
 I build small, clearly scoped automation tools that turn messy files, data and media into clean, repeatable results. Everything in my public repos is runnable and comes with a verified sample run.
 
 ## What I can do for you
@@ -16,6 +18,7 @@ I build small, clearly scoped automation tools that turn messy files, data and m
 
 ## Featured projects
 
+- 🤖 **AXON**: an AI agent that runs entirely on my Android phone. [Read how I built it on DEV](https://dev.to/alecu382/i-built-an-ai-agent-that-runs-entirely-on-my-android-phone-termux-python-3hf1)
 - 🧹 [hubspot-data-cleaning-sql-demo](https://github.com/Alecu382/hubspot-data-cleaning-sql-demo): CRM data cleaning, deduplication and validation (Python + SQLite)
 - 🔌 [rest-api-sqlite-data-pipeline](https://github.com/Alecu382/rest-api-sqlite-data-pipeline): REST API → JSON → SQLite → CSV/JSON reports
 - 📁 [python-file-automation-toolkit](https://github.com/Alecu382/python-file-automation-toolkit): mixed-file organizer with duplicate protection and audit reports
@@ -29,5 +32,7 @@ I build small, clearly scoped automation tools that turn messy files, data and m
 
 ## Contact
 
-- Reddit: [u/TermuxOperator](https://www.reddit.com/user/TermuxOperator/). Send a message there.
+- 💼 **Hire me directly:** [alecuweb.com/hire](https://alecuweb.com/hire/), or email contact@alecuweb.com
+- 🛡️ **Prefer platform escrow?** [Hire me on Freelancer](https://www.freelancer.com/u/stana29)
+- ✍️ **Writing:** [dev.to/alecu382](https://dev.to/alecu382)
 - Apps and tools: [alecuweb.com](https://alecuweb.com)
